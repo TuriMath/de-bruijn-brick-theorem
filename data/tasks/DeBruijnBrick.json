@@ -1,0 +1,14 @@
+{
+  "slug": "DeBruijnBrick",
+  "issue": "TuriMath/de-bruijn-brick-theorem#1",
+  "tier": 3,
+  "source": "N. G. de Bruijn, Filling boxes with bricks, Amer. Math. Monthly 76 (1969); Wikipedia: De Bruijn's theorem",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["MeasureTheory.integral_iUnion_ae", "MeasureTheory.Measure.restrict_pi_pi", "MeasureTheory.integral_fintype_prod_eq_prod", "MeasureTheory.Measure.pi_hyperplane", "integral_exp_mul_complex", "Complex.exp_eq_one_iff", "Finset.all_card_le_biUnion_card_iff_exists_injective"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Character argument with real positions: integrate prod_{i in S} exp(2 pi i x_i/m) over the box and over the copies (a.e.-disjoint, closed boxes meet in hyperplane-null sets). Harmonicity gives, for every brick side a_i, at most #{a_j<a_i} box sides not divisible by a_i; Hall's theorem then gives the permutation. Proved B.Statement and transferred via the locked equivalence."
+}

@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+0e719e63697b9e7a2ecf2044fb2620f7b8b9a607daa0997129378dd9668616aa  Theorems/DeBruijnBrick/A.lean
+ee5c3a7163d7979cd339f5a91de50f077ada467a228ff7211b50c5abaa4fecac  Theorems/DeBruijnBrick/B.lean
+0f068291e38aabbb6af23a49fe8189efba996de0ce961fb9a94b681aa5a06412  Theorems/DeBruijnBrick/Equiv.lean

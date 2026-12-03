@@ -2,3 +2,4 @@
 import Theorems.DeBruijnBrick.A
 import Theorems.DeBruijnBrick.B
 import Theorems.DeBruijnBrick.Equiv
+import Theorems.DeBruijnBrick.Proof
